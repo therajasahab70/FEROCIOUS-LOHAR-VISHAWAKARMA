@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viral Reels AI — Gemini</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">GEMINI POWERED</div>
+      <h1>Viral Reels <span>AI</span></h1>
+      <p>अपनी Reel के फ्रेम अपलोड करें और content, hook, caption व editing पर AI सुझाव पाएँ।</p>
+    </header>
+
+    <section class="card">
+      <form id="auditForm">
+        <label>Instagram Reel URL <small>(वैकल्पिक)</small>
+          <input id="reelUrl" type="url" placeholder="https://www.instagram.com/reel/...">
+        </label>
+        <label>Reel वीडियो अपलोड करें <strong>*</strong>
+          <input id="video" type="file" accept="video/mp4,video/webm,video/quicktime" required>
+          <small>MP4 / WebM / MOV — वीडियो से अधिकतम 6 sample frames लिए जाएँगे।</small>
+        </label>
+        <label>Reel की Category
+          <select id="category">
+            <option value="">Select करें</option>
+            <option>Entertainment</option><option>Education</option><option>Comedy</option>
+            <option>Fitness</option><option>Fashion</option><option>Travel</option>
+            <option>Business</option><option>Other</option>
+          </select>
+        </label>
+        <label>अभी का Caption <small>(वैकल्पिक)</small>
+          <textarea id="caption" rows="3" placeholder="अपना मौजूदा caption लिखें..."></textarea>
+        </label>
+        <label>वीडियो के बारे में कुछ बताना चाहें <small>(वैकल्पिक)</small>
+          <textarea id="context" rows="3" placeholder="वीडियो का उद्देश्य या target audience..."></textarea>
+        </label>
+        <button id="submitBtn" type="submit">मेरी Reel का AI Audit करें</button>
+      </form>
+      <div id="status" role="status"></div>
+    </section>
+
+    <section id="resultCard" class="card result-card" hidden>
+      <h2>आपकी Reel Audit Report</h2>
+      <pre id="result"></pre>
+      <button id="copyBtn" class="secondary" type="button">Report Copy करें</button>
+    </section>
+    <footer>नोट: यह टूल viral होने या निश्चित views की गारंटी नहीं देता। Instagram URL अपने-आप fetch नहीं होता; वीडियो अपलोड करना ज़रूरी है। यह version चुने हुए visual frames देखता है, audio या private Insights नहीं।</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
