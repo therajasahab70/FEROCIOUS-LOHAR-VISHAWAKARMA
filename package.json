@@ -1,0 +1,9 @@
+{
+  "name": "viral-reels-ai-gemini",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Viral Reels AI website powered by Gemini and hosted on Render",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" },
+  "engines": { "node": ">=18" }
+}
